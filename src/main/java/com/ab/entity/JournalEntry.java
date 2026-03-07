@@ -1,9 +1,8 @@
 package com.ab.entity;
-
 import lombok.Data;
+import org.bson.types.ObjectId;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
-
 import java.time.LocalDate;
 
 @Data
@@ -11,8 +10,8 @@ import java.time.LocalDate;
 public class JournalEntry {
 
     @Id
-    private String id;
+    private ObjectId id;
     private String title;
     private String content;
-    private LocalDate date;   // ADD THIS
+    private LocalDate date;
 }
